@@ -1,0 +1,2 @@
+dune-client>=1.13.4,<2
+requests>=2.31,<3
